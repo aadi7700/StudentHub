@@ -1,0 +1,72 @@
+.login-container {
+  max-width: 400px;
+  margin: 3rem auto;
+  padding: 2rem 2.5rem;
+  background: #f9faff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 64, 128, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #003366;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.login-container p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-align: left;
+  font-size: 1rem;
+  color: #004080;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  margin-top: 0.3rem;
+  border-radius: 6px;
+  border: 1.8px solid #004080;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #0073e6;
+  box-shadow: 0 0 6px #0073e6;
+}
+
+.login-form button {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #004080;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.login-form button:hover {
+  background-color: #0059b3;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    margin: 1.5rem 1rem;
+    padding: 1.5rem 1.5rem;
+  }
+}
